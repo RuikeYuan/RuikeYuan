@@ -22,7 +22,7 @@
 - 👨‍💻 Previously a **Full Stack Developer (mainly backend)** at  
   **[Denovit](https://www.denovit.nl/)**
 
-- 📫 Email: **[r.yuan.3@umail.leidenuniv.nl](mailto:banbantty12@gmail.com)**
+- 📫 Email: **[banbantty12@gmail.com](mailto:banbantty12@gmail.com)**
 
 ---
 
