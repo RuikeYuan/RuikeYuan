@@ -16,7 +16,7 @@
 - 🎓 I completed my preparatory year at  
   **[NHL Stenden University of Applied Sciences](https://www.nhlstenden.com/en)**
 
-- 🎓 Currently a **Data Science and Artificial Intelligence** student at  
+- 🎓 Studied **Data Science and Artificial Intelligence** at  
   **[Leiden University](https://www.universiteitleiden.nl/en)**
 
 - 👨‍💻 Previously a **Full Stack Developer (mainly backend)** at  
